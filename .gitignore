@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Chaves e logs sensíveis de laboratório
+*.key
+*.enc
+*.log
+*.txt
+!ransomware/arquivos_teste/exemplo.txt
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+*~

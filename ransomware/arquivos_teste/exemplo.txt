@@ -1,0 +1,2 @@
+Arquivo de exemplo para simulação em ambiente controlado.
+Bootcamp: DIO — Santander Cibersegurança do Zero.
