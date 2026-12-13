@@ -110,34 +110,24 @@ e evitando que esse tipo de ataque chegue a um sistema real.
 
 ---
 
-## 📂 Comandos Utilizados
+## 📂 Comandos Utilizados (Linux vs. Windows)
 
 ### Ransomware
-```bash
-# Criptografar arquivos
-python3 ransomware.py
-
-# Descriptografar arquivos
-python3 descriptografar.py
-```
+| Ação | Linux | Windows |
+| :--- | :--- | :--- |
+| **Criptografar arquivos** | `python3 ransomware.py` | `python ransomware.py` |
+| **Descriptografar arquivos** | `python3 descriptografar.py` | `python descriptografar.py` |
 
 ### Keylogger
-```bash
-# Instalar dependência
-pip install pynput
+| Ação | Linux | Windows |
+| :--- | :--- | :--- |
+| **Instalar dependência** | `pip install pynput` | `pip install pynput` |
+| **Executar script** | `python keylogger.py` | `python keylogger.py` |
+| **Ocultar alterando extensão** | `mv keylogger.py keylogger.pyw` | `ren keylogger.py keylogger.pyw` |
+| **Executar em segundo plano** | `sudo ./venv/bin/python keylogger.pyw` | `pythonw keylogger.pyw` |
+| **Enviar capturas por e-mail** | `python3 keylogger_email.py` | `python keylogger_email.py` |
 
-# Executar script
-python keylogger.py
-
-# Ocultar o script alterando a extensão
-mv keylogger.py keylogger.pyw
-
-# Executar em segundo plano
-sudo ./venv/bin/python keylogger.pyw
-
-# Enviar capturas por e-mail
-python3 keylogger_email.py
-```
+> Para mais detalhes (incluindo ativação de `venv` e comandos de monitoramento/detecção), consulte [docs/comandos.md](docs/comandos.md).
 
 ---
 
